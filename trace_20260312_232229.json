@@ -1,0 +1,2357 @@
+[
+  {
+    "step": 0,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": 0.1399999999999999,
+        "down": -1.14
+      },
+      "payment": {
+        "up": 0.1399999999999999,
+        "down": -1.14
+      },
+      "order": {
+        "up": 0.1399999999999999,
+        "down": -1.14
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 0,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 0,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 0.0,
+      "latency": 0.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 0,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 0.0,
+      "latency": 0.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 0,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 0.0,
+      "latency": 0.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 0,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 0,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": 0.03249999999999997,
+        "down": -1.0325
+      },
+      "payment": {
+        "up": 0.04125000000000001,
+        "down": -1.04125
+      },
+      "order": {
+        "up": 0.03249999999999997,
+        "down": -1.0325
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 0,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 0,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 16.666666666666668,
+      "latency": 83.33333333333333
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 0,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 15.0,
+      "latency": 80.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 0,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 16.666666666666668,
+      "latency": 83.33333333333333
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 0,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 1,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": 0.009000000000000008,
+        "down": -1.009
+      },
+      "payment": {
+        "up": 0.04400000000000004,
+        "down": -1.044
+      },
+      "order": {
+        "up": 0.009000000000000008,
+        "down": -1.009
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 1,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 1,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 16.25,
+      "latency": 82.5
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 1,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.0,
+      "latency": 70.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 1,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 16.25,
+      "latency": 82.5
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 1,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 2,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": 0.004166666666666541,
+        "down": -1.0041666666666664
+      },
+      "payment": {
+        "up": 0.004166666666666541,
+        "down": -1.0041666666666664
+      },
+      "order": {
+        "up": 0.015833333333333255,
+        "down": -1.0158333333333331
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 2,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 2,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 13.0,
+      "latency": 76.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 2,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 13.0,
+      "latency": 76.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 2,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.0,
+      "latency": 72.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 2,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 3,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.050000000000000044,
+        "down": -0.95
+      },
+      "payment": {
+        "up": -0.010000000000000009,
+        "down": -0.99
+      },
+      "order": {
+        "up": -0.025000000000000022,
+        "down": -0.975
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 3,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 3,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 18.333333333333332,
+      "latency": 86.66666666666667
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 3,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.666666666666666,
+      "latency": 73.33333333333333
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 3,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 14.166666666666666,
+      "latency": 78.33333333333333
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 3,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 4,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.03875000000000006,
+        "down": -0.9612499999999999
+      },
+      "payment": {
+        "up": -0.030000000000000027,
+        "down": -0.97
+      },
+      "order": {
+        "up": -0.04312500000000008,
+        "down": -0.9568749999999999
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 4,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 4,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 12.857142857142858,
+      "latency": 75.71428571428571
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 4,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.428571428571429,
+      "latency": 72.85714285714286
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 4,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 13.571428571428571,
+      "latency": 77.14285714285714
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 4,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 5,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.053888888888888986,
+        "down": -0.946111111111111
+      },
+      "payment": {
+        "up": -0.053888888888888986,
+        "down": -0.946111111111111
+      },
+      "order": {
+        "up": -0.05777777777777793,
+        "down": -0.9422222222222221
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 5,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 5,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.875,
+      "latency": 73.75
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 5,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.875,
+      "latency": 73.75
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 5,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 12.5,
+      "latency": 75.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 5,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 6,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.07700000000000001,
+        "down": -0.923
+      },
+      "payment": {
+        "up": -0.07,
+        "down": -0.9299999999999999
+      },
+      "order": {
+        "up": -0.07350000000000007,
+        "down": -0.9264999999999999
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 6,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 6,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 12.222222222222221,
+      "latency": 74.44444444444444
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 6,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.11111111111111,
+      "latency": 72.22222222222223
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 6,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.666666666666666,
+      "latency": 73.33333333333333
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 6,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 7,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.0931818181818182,
+        "down": -0.9068181818181817
+      },
+      "payment": {
+        "up": -0.09000000000000002,
+        "down": -0.9099999999999999
+      },
+      "order": {
+        "up": -0.09954545454545466,
+        "down": -0.9004545454545454
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 7,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 7,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.5,
+      "latency": 73.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 7,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.0,
+      "latency": 72.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 7,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 12.5,
+      "latency": 75.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 7,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 8,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.11875000000000002,
+        "down": -0.88125
+      },
+      "payment": {
+        "up": -0.10708333333333331,
+        "down": -0.8929166666666667
+      },
+      "order": {
+        "up": -0.11291666666666667,
+        "down": -0.8870833333333333
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 8,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 8,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 12.272727272727273,
+      "latency": 74.54545454545455
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 8,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.454545454545455,
+      "latency": 70.9090909090909
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 8,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.363636363636363,
+      "latency": 72.72727272727273
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 8,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 9,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.14076923076923087,
+        "down": -0.8592307692307691
+      },
+      "payment": {
+        "up": -0.12461538461538468,
+        "down": -0.8753846153846153
+      },
+      "order": {
+        "up": -0.12461538461538468,
+        "down": -0.8753846153846153
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 9,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 9,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 12.5,
+      "latency": 75.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 9,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.0,
+      "latency": 70.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 9,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 10.0,
+      "latency": 70.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 9,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 10,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.15499999999999997,
+        "down": -0.845
+      },
+      "payment": {
+        "up": -0.14750000000000002,
+        "down": -0.8525
+      },
+      "order": {
+        "up": -0.1600000000000001,
+        "down": -0.8399999999999999
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 10,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 10,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.538461538461538,
+      "latency": 73.07692307692308
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 10,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.384615384615385,
+      "latency": 70.76923076923077
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 10,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 12.307692307692308,
+      "latency": 74.61538461538461
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 10,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 11,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.17700000000000005,
+        "down": -0.823
+      },
+      "payment": {
+        "up": -0.17700000000000005,
+        "down": -0.823
+      },
+      "order": {
+        "up": -0.17233333333333334,
+        "down": -0.8276666666666667
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 11,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 11,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.785714285714286,
+      "latency": 73.57142857142857
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 11,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.785714285714286,
+      "latency": 73.57142857142857
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 11,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.071428571428571,
+      "latency": 72.14285714285714
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 11,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 12,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.015000000000000124,
+        "down": -0.6516666666666666
+      },
+      "payment": {
+        "up": -0.005666666666666709,
+        "down": -0.661
+      },
+      "order": {
+        "up": -0.012666666666666715,
+        "down": -0.654
+      }
+    },
+    "action": "no scaling",
+    "result": "scaling executed"
+  },
+  {
+    "step": 12,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 12,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.666666666666666,
+      "latency": 73.33333333333333
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 12,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.333333333333334,
+      "latency": 70.66666666666667
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 12,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.333333333333334,
+      "latency": 72.66666666666667
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 12,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 13,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.1987500000000001,
+        "down": -0.8012499999999999
+      },
+      "payment": {
+        "up": -0.19218750000000007,
+        "down": -0.8078124999999999
+      },
+      "order": {
+        "up": -0.19437500000000008,
+        "down": -0.8056249999999999
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 13,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 13,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 12.0,
+      "latency": 74.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 13,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.0,
+      "latency": 72.0
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 13,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.333333333333334,
+      "latency": 72.66666666666667
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 13,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 14,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.03427083333333347,
+        "down": -0.6323958333333333
+      },
+      "payment": {
+        "up": -0.025520833333333437,
+        "down": -0.6411458333333333
+      },
+      "order": {
+        "up": -0.03645833333333348,
+        "down": -0.6302083333333333
+      }
+    },
+    "action": "no scaling",
+    "result": "scaling executed"
+  },
+  {
+    "step": 14,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 14,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.5625,
+      "latency": 73.125
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 14,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.3125,
+      "latency": 70.625
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 14,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.875,
+      "latency": 73.75
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 14,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 15,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.2120588235294118,
+        "down": -0.7879411764705881
+      },
+      "payment": {
+        "up": -0.20794117647058824,
+        "down": -0.7920588235294117
+      },
+      "order": {
+        "up": -0.2120588235294118,
+        "down": -0.7879411764705881
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 15,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 15,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 10.9375,
+      "latency": 71.875
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 15,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.3125,
+      "latency": 70.625
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 15,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 10.9375,
+      "latency": 71.875
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 15,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 16,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.04950980392156873,
+        "down": -0.6171568627450981
+      },
+      "payment": {
+        "up": -0.04950980392156873,
+        "down": -0.6171568627450981
+      },
+      "order": {
+        "up": -0.05156862745098051,
+        "down": -0.6150980392156862
+      }
+    },
+    "action": "no scaling",
+    "result": "scaling executed"
+  },
+  {
+    "step": 16,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 16,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 10.882352941176471,
+      "latency": 71.76470588235294
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 16,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.882352941176471,
+      "latency": 71.76470588235294
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 16,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.176470588235293,
+      "latency": 72.3529411764706
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 16,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 17,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.23388888888888898,
+        "down": -0.766111111111111
+      },
+      "payment": {
+        "up": -0.23000000000000004,
+        "down": -0.77
+      },
+      "order": {
+        "up": -0.23777777777777792,
+        "down": -0.7622222222222221
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 17,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 17,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.176470588235293,
+      "latency": 72.3529411764706
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 17,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.588235294117647,
+      "latency": 71.17647058823529
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 17,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.764705882352942,
+      "latency": 73.52941176470588
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 17,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 18,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.07111111111111129,
+        "down": -0.5955555555555554
+      },
+      "payment": {
+        "up": -0.06916666666666688,
+        "down": -0.5974999999999999
+      },
+      "order": {
+        "up": -0.07111111111111129,
+        "down": -0.5955555555555554
+      }
+    },
+    "action": "no scaling",
+    "result": "scaling executed"
+  },
+  {
+    "step": 18,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 18,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.11111111111111,
+      "latency": 72.22222222222223
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 18,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.833333333333334,
+      "latency": 71.66666666666667
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 18,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.11111111111111,
+      "latency": 72.22222222222223
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 18,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 19,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.24815789473684213,
+        "down": -0.7518421052631579
+      },
+      "payment": {
+        "up": -0.25368421052631585,
+        "down": -0.7463157894736842
+      },
+      "order": {
+        "up": -0.25921052631578956,
+        "down": -0.7407894736842104
+      }
+    },
+    "action": [
+      [
+        "scale_up",
+        "auth"
+      ],
+      [
+        "scale_up",
+        "payment"
+      ],
+      [
+        "scale_up",
+        "order"
+      ]
+    ],
+    "result": "scaling executed"
+  },
+  {
+    "step": 19,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 19,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 10.277777777777779,
+      "latency": 70.55555555555556
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 19,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 11.11111111111111,
+      "latency": 72.22222222222223
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 19,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 11.944444444444445,
+      "latency": 73.88888888888889
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 19,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  },
+  {
+    "step": 20,
+    "agent": "ScalingAgent",
+    "observation": {
+      "auth": {
+        "cpu": 11.31578947368421,
+        "instances": 19
+      },
+      "payment": {
+        "cpu": 10.263157894736842,
+        "instances": 19
+      },
+      "order": {
+        "cpu": 10.526315789473685,
+        "instances": 19
+      }
+    },
+    "internal_state": {
+      "last_scale_time": {
+        "auth": 20,
+        "payment": 20,
+        "order": 20
+      }
+    },
+    "utilities": {
+      "auth": {
+        "up": -0.09254385964912293,
+        "down": -0.5741228070175438
+      },
+      "payment": {
+        "up": -0.08517543859649135,
+        "down": -0.5814912280701754
+      },
+      "order": {
+        "up": -0.08701754385964922,
+        "down": -0.5796491228070175
+      }
+    },
+    "action": "no scaling",
+    "result": "scaling executed"
+  },
+  {
+    "step": 20,
+    "agent": "LoadBalancerAgent",
+    "observation": {},
+    "internal_state": {},
+    "utilities": {},
+    "action": "rebalanced weights",
+    "result": "weights updated"
+  },
+  {
+    "step": 20,
+    "agent": "ServiceAgent-auth",
+    "observation": {
+      "cpu": 11.31578947368421,
+      "latency": 72.63157894736842
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 20,
+    "agent": "ServiceAgent-payment",
+    "observation": {
+      "cpu": 10.263157894736842,
+      "latency": 70.52631578947368
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 20,
+    "agent": "ServiceAgent-order",
+    "observation": {
+      "cpu": 10.526315789473685,
+      "latency": 71.05263157894737
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "observed"
+  },
+  {
+    "step": 20,
+    "agent": "MonitoringAgent",
+    "observation": {
+      "global_avg_cpu": 10.701754385964913
+    },
+    "internal_state": {},
+    "utilities": {},
+    "action": "none",
+    "result": "monitored"
+  }
+]

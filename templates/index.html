@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-Agent RL Scaling Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: Arial; margin: 20px; background: #f0f2f5; }
+        h1 { text-align: center; }
+        .dashboard { max-width: 1200px; margin: auto; }
+        .controls { text-align: center; margin: 20px 0; }
+        button {
+            padding: 10px 20px; margin: 5px; font-size: 16px;
+            background: #007bff; color: white; border: none; border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover { background: #0056b3; }
+        .fail-btn { background: #dc3545; }
+        .fail-btn:hover { background: #a71d2a; }
+        .service-panel { display: flex; gap: 20px; flex-wrap: wrap; margin: 20px 0; }
+        .card {
+            background: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            flex: 1; min-width: 200px;
+        }
+        .card h2 { margin-top: 0; text-transform: capitalize; }
+        .metric { margin: 10px 0; font-size: 1.1em; }
+        .bar-chart-container {
+            background: white; border-radius: 8px; padding: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .actions { background: white; padding: 10px; border-radius: 5px; margin-top: 20px; }
+        .qtable-container {
+            margin-top: 20px; background: white; border-radius: 8px; padding: 15px;
+            max-height: 300px; overflow: auto; display: none;
+        }
+        .qtable-header {
+            cursor: pointer; background: #e9ecef; padding: 10px; border-radius: 5px;
+            margin-top: 20px; text-align: center; font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <h1>Multi-Agent RL Scaling Dashboard</h1>
+    <div class="controls">
+        <button onclick="location.href='/festive-sale'" style="background:#28a745;">🎉 Open Festive Sale Page</button>
+        <button onclick="simulateBurst()" style="background:#dc3545;">⚡ Burst: 100 Add to Cart + Payments</button>
+        <button onclick="showQTable()" style="background:#6c757d;">📊 Show Q-Table</button>
+    </div>
+    <div class="controls">
+        <button class="fail-btn" onclick="failInstance('order')">💥 Fail Order Instance</button>
+        <button class="fail-btn" onclick="failInstance('payment')">💥 Fail Payment Instance</button>
+        <button class="fail-btn" onclick="failInstance('search')">💥 Fail Search Instance</button>
+    </div>
+    <div class="service-panel" id="service-panel"></div>
+
+    <!-- Only Current Latency bar chart -->
+    <div class="bar-chart-container">
+        <h3>Current Latency (ms)</h3>
+        <canvas id="latencyBarChart" width="400" height="200"></canvas>
+    </div>
+
+    <div class="actions">
+        <h3>Agent Actions</h3>
+        <p id="scaling-action">Scaling: ...</p>
+        <p id="lb-action">Load Balancer: ...</p>
+    </div>
+
+    <div id="qtableSection">
+        <div class="qtable-header" onclick="showQTable()">📋 Click to show/hide Q-Table</div>
+        <div id="qtableContainer" class="qtable-container"><pre id="qtableContent">Loading...</pre></div>
+    </div>
+</div>
+
+<script>
+    function showQTable() {
+        const container = document.getElementById('qtableContainer');
+        if (container.style.display !== 'block') {
+            container.style.display = 'block';
+            fetchQTable();
+        }
+        document.getElementById('qtableSection').scrollIntoView({ behavior: 'smooth' });
+    }
+    function fetchQTable() {
+        fetch('/api/qtable')
+            .then(res => res.json())
+            .then(data => {
+                const pre = document.getElementById('qtableContent');
+                if (Object.keys(data).length === 0) pre.innerText = "Q-Table empty. Generate requests.";
+                else {
+                    let txt = "";
+                    for (let [k,v] of Object.entries(data)) txt += `${k}: ${v.toFixed(4)}\n`;
+                    pre.innerText = txt;
+                }
+            })
+            .catch(err => pre.innerText = "Error");
+    }
+    function sendRequest(service) {
+        fetch(`/api/request/${service}`).catch(console.error);
+    }
+    function simulateBurst() {
+        for (let i = 0; i < 100; i++) {
+            fetch('/api/request/order');
+            fetch('/api/request/payment');
+        }
+        alert("100 Add to Cart and 100 payment requests sent!");
+    }
+    function failInstance(service) {
+        fetch(`/api/fail/${service}`)
+            .then(res => res.json())
+            .then(data => alert(`Failed instance for ${service}: ${data.status}`))
+            .catch(err => alert("Error: " + err));
+    }
+
+    // Bar chart only
+    const barCtx = document.getElementById('latencyBarChart').getContext('2d');
+    const latencyBar = new Chart(barCtx, {
+        type: 'bar',
+        data: {
+            labels: ['order', 'payment', 'search'],
+            datasets: [{ label: 'Latency (ms)', data: [50, 50, 50], backgroundColor: 'rgba(54,162,235,0.5)' }]
+        },
+        options: { responsive: true, scales: { y: { beginAtZero: true, title: { display: true, text: 'Latency (ms)' } } } }
+    });
+
+    function updateDashboard() {
+        fetch('/api/metrics')
+            .then(res => res.json())
+            .then(data => {
+                // Update service cards
+                const panel = document.getElementById('service-panel');
+                panel.innerHTML = '';
+                for (let [svc, m] of Object.entries(data)) {
+                    if (svc === 'time_step' || svc === 'agent_actions' || svc === 'total_instances' || svc === 'scaling_rewards') continue;
+                    panel.innerHTML += `<div class="card"><h2>${svc}</h2>
+                        <div class="metric">CPU: ${m.avg_cpu.toFixed(1)}%</div>
+                        <div class="metric">Latency: ${m.avg_latency.toFixed(1)} ms</div>
+                        <div class="metric">Active Instances: ${m.active_instances} / ${m.instances}</div>
+                        <div class="metric">Requests: ${m.requests}</div>
+                        <div class="metric">Capacity: ${m.capacity} (max ${m.max_per_instance}/inst)</div>
+                        <div class="metric">Predicted Requests: ${m.predicted_requests}</div>
+                    </div>`;
+                }
+
+                // Update bar chart with current latency
+                const services = ['order', 'payment', 'search'];
+                const currentLatencies = services.map(s => data[s].avg_latency);
+                latencyBar.data.datasets[0].data = currentLatencies;
+                latencyBar.update();
+
+                // Agent actions
+                let act = '';
+                for (let [svc, a] of Object.entries(data.agent_actions.scaling)) act += `${svc}: ${a} `;
+                document.getElementById('scaling-action').innerHTML = `Scaling: ${act || 'none'}`;
+                document.getElementById('lb-action').innerText = `Load Balancer: ${data.agent_actions.load_balancer}`;
+            }).catch(console.error);
+    }
+
+    setInterval(updateDashboard, 1000);
+    setInterval(() => {
+        const container = document.getElementById('qtableContainer');
+        if (container.style.display === 'block') fetchQTable();
+    }, 5000);
+</script>
+</body>
+</html>

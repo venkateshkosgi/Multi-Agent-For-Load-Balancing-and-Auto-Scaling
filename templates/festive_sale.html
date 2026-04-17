@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Festive Sale – 10 Products</title>
+    <style>
+        body { font-family: Arial; margin: 20px; background: #f8f9fa; }
+        h1 { color: #d32f2f; text-align: center; }
+        .sale-banner { background: #ffc107; padding: 10px; text-align: center; font-weight: bold; margin-bottom: 20px; border-radius: 5px; }
+        .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+        .product-card { background: white; border-radius: 8px; padding: 15px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .product-card img { width: 100%; max-height: 150px; object-fit: contain; border-radius: 5px; background: #f1f1f1; }
+        .product-card h3 { margin: 10px 0; }
+        .price { color: #b12704; font-size: 1.4em; font-weight: bold; }
+        .button-group { margin-top: 10px; display: flex; gap: 10px; justify-content: center; }
+        .cart-btn { background: #28a745; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; }
+        .pay-btn { background: #007bff; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; }
+        .cart-btn:hover { background: #218838; }
+        .pay-btn:hover { background: #0056b3; }
+        .bulk-controls { text-align: center; margin: 20px 0; }
+        .bulk-btn { background: #dc3545; padding: 10px 20px; margin: 5px; }
+        .info { text-align: center; margin-top: 20px; }
+        a { color: #007bff; }
+        .message { position: fixed; bottom: 20px; right: 20px; background: #333; color: white; padding: 10px; border-radius: 5px; display: none; z-index: 1000; }
+    </style>
+</head>
+<body>
+<div class="sale-banner">🔥 FESTIVE SALE – Up to 50% off! 🔥</div>
+<h1>🛍️ Shop Now – 10 Products</h1>
+<div class="bulk-controls">
+    <button class="bulk-btn" onclick="simulateBulkOrders(100)">🎉 Simulate 100 Orders + Payments</button>
+    <button onclick="sendSearch()">🔍 Simulate 1 Search</button>
+</div>
+<div class="products">
+    {% for product in products %}
+    <div class="product-card">
+        <img src="{{ product.image }}" alt="{{ product.name }}">
+        <h3>{{ product.name }}</h3>
+        <div class="price">${{ product.price }}</div>
+        <div class="button-group">
+            <button class="cart-btn" onclick="addToCart({{ product.id }})">Add to Cart</button>
+            <button class="pay-btn" onclick="payNow({{ product.id }})">Pay Now</button>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+<div class="info">
+    <p>"Add to Cart" checks inventory and creates an order. "Pay Now" processes payment.<br>
+    <a href="/" target="_blank">Open Dashboard in new tab</a> to watch scaling.</p>
+</div>
+<div id="message" class="message"></div>
+
+<script>
+    function showMessage(text, isError = false) {
+        const msgDiv = document.getElementById('message');
+        msgDiv.innerText = text;
+        msgDiv.style.backgroundColor = isError ? '#dc3545' : '#28a745';
+        msgDiv.style.display = 'block';
+        setTimeout(() => { msgDiv.style.display = 'none'; }, 3000);
+    }
+
+    async function addToCart(productId) {
+        try {
+            const response = await fetch(`/api/add_to_cart/${productId}`, { method: 'POST' });
+            const data = await response.json();
+            if (response.ok) {
+                showMessage(data.message);
+            } else {
+                showMessage(data.error || 'Failed to add to cart', true);
+            }
+        } catch (err) {
+            showMessage('Network error', true);
+        }
+    }
+
+    async function payNow(productId) {
+        try {
+            const response = await fetch(`/api/pay/${productId}`, { method: 'POST' });
+            const data = await response.json();
+            if (response.ok) {
+                showMessage(data.message);
+            } else {
+                showMessage(data.error || 'Payment failed', true);
+            }
+        } catch (err) {
+            showMessage('Network error', true);
+        }
+    }
+
+    async function sendSearch() {
+        try {
+            const response = await fetch('/api/search');
+            const data = await response.json();
+            showMessage(data.message);
+        } catch (err) {
+            showMessage('Search failed', true);
+        }
+    }
+
+    async function simulateBulkOrders(count) {
+        try {
+            const response = await fetch('/api/bulk_orders', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ count: count })
+            });
+            const data = await response.json();
+            showMessage(data.message);
+        } catch (err) {
+            showMessage('Bulk simulation failed', true);
+        }
+    }
+</script>
+</body>
+</html>
